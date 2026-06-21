@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Node (if you ever add it)
+node_modules/
+.env
+
+# Build output
+dist/

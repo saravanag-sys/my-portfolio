@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saravana — Everything Search</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <header class="navbar">
+    <span class="logo">Online Centre</span>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#search">Search</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    
+    <!-- Circles removed - they belong in CSS if at all -->
+  </header>
+
+  <!-- ── Hero / About ── -->
+  <section id="home" class="hero">
+    <h1>Welcome to SJ Online Centre</h1>
+    <p>one-stop portal for everything...<p>
+    
+    <!-- NEW: Search bar -->
+    <div class="search-container">
+      <input 
+        type="text" 
+        id="search-input" 
+        class="search-box" 
+        placeholder="Search anything..."
+      />
+      <button class="search-btn" onclick="handleSearch()">🔍</button>
+    </div>
+  </section>
+  
+  <!-- NEW: Categories section -->
+  <section id="categories" class="categories-section">
+    <!--<h2>Browse by Category</h2>-->
+    <div class="category-grid" id="category-grid"></div>
+  </section>
+  
+  <!-- NEW: Results section -->
+  <section id="results" class="results-section" style="display: none;">
+    <h2>Search Results for: <span id="search-query"></span></h2>
+    <div class="results-container" id="results-container"></div>
+  </section>
+
+  <footer>
+    <!--<p>Built with HTML, CSS &amp; JavaScript &mdash; <span id="year"></span></p>-->
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
